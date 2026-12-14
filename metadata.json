@@ -1,0 +1,6 @@
+{
+  "name": "A.H Garments | Luxury Tailored Apparel & Ready-to-Wear",
+  "description": "Discover timeless elegance, master tailoring, and ready-to-wear luxury collections by A.H Garments.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
